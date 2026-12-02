@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f1">
+  <title>Random Birthday Wishes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <div class="balloons" aria-hidden="true">🎈 🎂 🎈</div>
+    <p class="eyebrow">A LITTLE BIRTHDAY MAGIC</p>
+    <h1>Make someone<br><span>feel special.</span></h1>
+    <p class="intro">Need the perfect birthday message? Pick a vibe and let us find the words.</p>
+
+    <label for="vibe">Choose a vibe</label>
+    <select id="vibe">
+      <option value="all">Surprise me ✨</option>
+      <option value="sweet">Sweet & heartfelt 💖</option>
+      <option value="funny">Funny 😄</option>
+      <option value="short">Short & simple 🎉</option>
+      <option value="hindi">Hindi / Hinglish 🇮🇳</option>
+    </select>
+
+    <section class="wish-box" aria-live="polite">
+      <span class="quote-mark">“</span>
+      <p id="wish">Your next birthday wish is one click away.</p>
+      <span class="sparkle" aria-hidden="true">✦</span>
+    </section>
+
+    <div class="actions">
+      <button class="primary" id="generate">Surprise me <span>↗</span></button>
+      <button class="copy" id="copy" aria-label="Copy birthday wish">▢ <span>Copy</span></button>
+    </div>
+    <p class="note" id="note">Made for the people who make life brighter.</p>
+  </main>
+  <div class="footer">GOOD VIBES. GREAT BIRTHDAYS. <span>♥</span></div>
+  <script src="script.js"></script>
+</body>
+</html>
